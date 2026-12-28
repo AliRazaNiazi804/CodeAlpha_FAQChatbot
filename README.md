@@ -1,40 +1,39 @@
-# 🤖 CodeAlpha AI Internship Projects
+# FAQ Chatbot
 
-Complete AI/ML project suite for CodeAlpha internship program. This repository contains **4 cutting-edge AI applications** demonstrating real-world AI implementation.
+A Python desktop FAQ chatbot with a Tkinter interface. It compares a user's question with a predefined set of frequently asked questions and returns the closest matching answer.
 
----
+## Features
 
-## 📋 Projects Overview
+- Desktop chat interface built with Tkinter.
+- Predefined FAQ knowledge base.
+- Text normalization and similarity-based question matching.
+- Displays a match/confidence-style score to help interpret the selected answer.
 
+## Technology
 
-### ✅ TASK 2: Chatbot for FAQs
-**File:** `chatbot_faq.py`
+- Python
+- Tkinter (standard-library GUI)
+- `difflib` for string similarity
+- Regular expressions and basic text preprocessing
 
-An intelligent FAQ chatbot powered by NLP that matches user questions with the best answers.
+## Run locally
 
-**Features:**
-- 🤖 10+ pre-loaded FAQs covering Python, Machine Learning, and AI
-- 🧠 Intelligent question matching using sequence similarity
-- 📊 Confidence score display
-- 📚 View all FAQs button
-- 💬 Real-time chat interface
-- 🎯 Text preprocessing and normalization
+1. Install Python 3.8 or later.
+2. Clone this repository and open the project directory.
+3. Run:
 
-**How to Run:**
 ```bash
 python chatbot_faq.py
 ```
 
-**Technologies Used:**
-- Tkinter (GUI)
-- difflib (Sequence Matching for similarity)
-- NLP preprocessing (regex, text normalization)
+Tkinter and `difflib` are part of the Python standard library, so they do not normally need separate pip installation.
 
-**Sample Questions:**
-- "What is Python?"
-- "How do I start with AI?"
-- "What is machine learning?"
-- "What are neural networks?"
+## Repository contents
 
----
+- `chatbot_faq.py` — chatbot application
+- `requirements.txt` — dependency file
+- `QUICK_START.md` — additional setup notes
 
+## Limitations
+
+This is a rule/similarity-based FAQ prototype, not a generative AI chatbot and not a trained language model. Its answers are limited to the questions and responses defined in its knowledge base.

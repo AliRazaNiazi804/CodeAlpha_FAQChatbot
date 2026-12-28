@@ -4,14 +4,9 @@ A Python desktop FAQ chatbot with a Tkinter interface. It compares a user's ques
 
 ## Visual workflow
 
-```mermaid
-flowchart TD
-    A["User enters a question"] --> B["Text preprocessing"]
-    B --> C["Compare with predefined FAQs"]
-    C --> D["Select closest matching question"]
-    D --> E["Show matched answer and similarity-style score"]
-    F["Predefined FAQ knowledge base"] --> C
-```
+![FAQ Chatbot workflow](assets/faq-chatbot-workflow.svg)
+
+*Workflow diagram showing the predefined FAQ matching process. This is a similarity-based prototype, not a generative AI model.*
 
 ## Features
 
@@ -44,6 +39,7 @@ Tkinter and `difflib` are part of the Python standard library, so they do not no
 - `chatbot_faq.py` — chatbot application
 - `requirements.txt` — dependency file
 - `QUICK_START.md` — additional setup notes
+- `assets/faq-chatbot-workflow.svg` — workflow diagram
 
 ## Limitations
 

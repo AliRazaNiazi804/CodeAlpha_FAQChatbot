@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<title>FAQ chatbot question matching workflow</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17152c"/><stop offset="1" stop-color="#30204b"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".3"/></filter><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d8b4fe"/></marker><style>.h{font:700 34px Arial;fill:#faf5ff}.sub{font:17px Arial;fill:#e9d5ff}.n{filter:url(#s);stroke:#d8b4fe;stroke-width:2}.t{font:700 21px Arial;fill:white;text-anchor:middle}.st{font:15px Arial;fill:#f3e8ff;text-anchor:middle}.e{stroke:#d8b4fe;stroke-width:3;fill:none;marker-end:url(#m)}</style></defs>
+<rect width="1200" height="720" rx="28" fill="url(#bg)"/><text x="600" y="62" class="h" text-anchor="middle">FAQ Chatbot</text><text x="600" y="94" class="sub" text-anchor="middle">Tkinter interface • predefined FAQ matching • difflib</text>
+<path class="e" d="M600 190V235M600 320V365M600 450V495M600 580V615"/>
+<rect class="n" x="380" y="115" width="440" height="75" rx="18" fill="#6b21a8"/><text class="t" x="600" y="148">User Enters a Question</text><text class="st" x="600" y="173">Question submitted in desktop chat UI</text>
+<rect class="n" x="380" y="235" width="440" height="85" rx="18" fill="#4c1d95"/><text class="t" x="600" y="270">Text Preprocessing</text><text class="st" x="600" y="296">Basic normalization • regular expressions</text>
+<rect class="n" x="380" y="365" width="440" height="85" rx="18" fill="#6b21a8"/><text class="t" x="600" y="400">Compare Against FAQ List</text><text class="st" x="600" y="426">String similarity using difflib</text>
+<rect class="n" x="380" y="495" width="440" height="85" rx="18" fill="#4c1d95"/><text class="t" x="600" y="530">Choose Closest Match</text><text class="st" x="600" y="556">Select the most similar predefined question</text>
+<rect class="n" x="380" y="615" width="440" height="75" rx="18" fill="#6b21a8"/><text class="t" x="600" y="648">Display Answer + Match Score</text><text class="st" x="600" y="672">Answer comes from the stored FAQ knowledge base</text>
+<path class="e" d="M820 407H980V280"/><rect class="n" x="860" y="190" width="290" height="90" rx="16" fill="#581c87"/><text class="t" x="1005" y="225">Predefined FAQ</text><text class="t" x="1005" y="251">Knowledge Base</text>
+</svg>

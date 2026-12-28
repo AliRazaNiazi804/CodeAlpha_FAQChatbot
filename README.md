@@ -2,6 +2,12 @@
 
 A Python desktop FAQ chatbot with a Tkinter interface. It compares a user's question with a predefined set of frequently asked questions and returns the closest matching answer.
 
+## UI / UX preview
+
+![FAQ Chatbot desktop UI preview](assets/faq-chatbot-ui-preview.svg)
+
+*Conceptual desktop UI preview based on the Tkinter chat window and controls in the source code. The example conversation is illustrative.*
+
 ## Visual workflow
 
 ![FAQ Chatbot workflow](assets/faq-chatbot-workflow.svg)
@@ -40,6 +46,7 @@ Tkinter and `difflib` are part of the Python standard library, so they do not no
 - `requirements.txt` — dependency file
 - `QUICK_START.md` — additional setup notes
 - `assets/faq-chatbot-workflow.svg` — workflow diagram
+- `assets/faq-chatbot-ui-preview.svg` — conceptual UI preview
 
 ## Limitations
 

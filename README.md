@@ -2,6 +2,17 @@
 
 A Python desktop FAQ chatbot with a Tkinter interface. It compares a user's question with a predefined set of frequently asked questions and returns the closest matching answer.
 
+## Visual workflow
+
+```mermaid
+flowchart TD
+    A["User enters a question"] --> B["Text preprocessing"]
+    B --> C["Compare with predefined FAQs"]
+    C --> D["Select closest matching question"]
+    D --> E["Show matched answer and similarity-style score"]
+    F["Predefined FAQ knowledge base"] --> C
+```
+
 ## Features
 
 - Desktop chat interface built with Tkinter.
